@@ -1,45 +1,36 @@
-<h1>Hi, I'm Gaby Sillis! <img src="https://media.giphy.com/media/mTs11L9uuyGiI/giphy.gif" width="70"></h1>
+<h1 align="center">Hi, I'm Gaby 👋</h1>
 
-<p>
-iOS Developer focused on building scalable and high-quality mobile experiences using <strong>Swift</strong>.  
-I enjoy designing clean architectures, writing testable code and exploring modern Apple technologies.
+<p align="center">
+  <img width="180" alt="Cat in a suit holding a coffee" src="https://github.com/user-attachments/assets/ae41fb06-5216-49be-a773-63a0ba54220f"/>
 </p>
 
-<p>
-Currently working with <strong>Swift, UIKit, SwiftUI, RxSwift and Kotlin Multiplatform</strong>, building production apps and collaborating with cross-platform teams.  
-I also have experience with architectural patterns like <strong>MVVM, VIP-C and Coordinator</strong>, as well as testing using <strong>XCTest</strong>.
+<p align="center">
+  <b>Software Engineering student and iOS Developer</b><br/>
+  📍 São Paulo, Brazil
 </p>
 
-<p>
-Outside of coding, I love photographing the <strong>night sky</strong> and nature — combining technology and curiosity to explore the universe. 🌌
-</p>
 
----
+## 🛠️ Stack
 
-### About me:
+**Languages**
 
-```swift
-struct Person {
-    let name = "Gabriela Sillis"
-    let role = "iOS Developer"
-    let location = "Brazil 🇧🇷"
-    
-    let languages = [
-        "Swift",
-        "Python",
-        "Kotlin (KMP)"
-    ]
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-    let interests = [
-        "Astrophotography 🌌",
-        "Astronomy 🔭",
-        "Mobile Architecture",
-        "Learning new technologies"
-    ]
-    
-    var currentlyLearning = [
-        "Swift Concurrency",
-        "Advanced SwiftUI",
-        "System Design for Mobile"
-    ]
-}
+**Mobile**
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
+![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Data & Backend**
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+## 📫 Contact
+[Site](https://gsillis.dev) · [LinkedIn](https://linkedin.com/in/gabrielasillis/)
