@@ -9,6 +9,12 @@
   📍 São Paulo, Brazil
 </p>
 
+<p align="center">
+  <a href="https://gsillis.dev">
+  <img src="https://img.shields.io/badge/Site-gsillis.dev-7F52FF?style=for-the-badge" alt="Site: gsillis.dev" />
+</a>
+  </a>
+</p>
 
 ## 🛠️ Stack
 
@@ -31,6 +37,7 @@
 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 ## 📫 Contact
 [Site](https://gsillis.dev) · [LinkedIn](https://linkedin.com/in/gabrielasillis/)
